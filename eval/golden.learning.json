@@ -1,0 +1,48 @@
+{
+  "learningIntake": {
+    "javascriptBeginner": {
+      "input": "I want to learn JavaScript, beginner level, 10 hours per week for 8 weeks",
+      "expected": {
+        "skill": "javascript",
+        "currentLevel": "beginner",
+        "hoursPerWeek": 10
+      }
+    },
+    "pythonDataScience": {
+      "input": "Learn Python for data science, intermediate, 15 hours per week",
+      "expected": {
+        "skill": "python",
+        "currentLevel": "intermediate",
+        "hoursPerWeek": 15
+      }
+    }
+  },
+  "resourceSearch": {
+    "javascriptBeginner": {
+      "input": "Find JavaScript beginner courses",
+      "expected": {
+        "skill": "javascript"
+      }
+    },
+    "machineLearningIntermediate": {
+      "input": "Machine learning intermediate courses",
+      "expected": {
+        "skill": "machine-learning"
+      }
+    }
+  },
+  "curriculum": {
+    "eightWeekJavaScript": {
+      "input": {
+        "skill": "javascript",
+        "weeks": 8,
+        "hoursPerWeek": 10,
+        "currentLevel": "beginner"
+      },
+      "expected": {
+        "weeks": 8,
+        "curriculumLength": 8
+      }
+    }
+  }
+}
